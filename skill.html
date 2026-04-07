@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>我的个人主页</title>
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+		<style>
+			/* 自定义一点点样式，让背景更有质感 */
+			body {
+				background-color: #f0f2f5;
+				min-height: 100vh;
+				display: flex;
+				align-items: center;
+			}
+
+			.profile-img {
+				width: 150px;
+				height: 150px;
+				object-fit: cover;
+				/* 保证图片不变形 */
+			}
+		</style>
+	</head>
+	<body>
+
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-md-8 col-lg-6">
+
+					<!-- 名片卡片 -->
+					<div class="card shadow-lg border-0 rounded-3">
+						<!-- 头部背景色 -->
+						<div class="card-header bg-primary text-white text-center py-4">
+							<h2 class="mb-0">张三的个人主页</h2>
+							<small>前端开发初学者</small>
+						</div>
+
+						<div class="card-body text-center p-5">
+							<!-- 头像 -->
+							<!-- 这里使用了一个在线占位图，你可以换成自己的图片链接 -->
+							<img src="https://via.placeholder.com/150" alt="头像"
+								class="rounded-circle profile-img mb-3 border border-3 border-white shadow">
+
+							<h3 class="card-title">你好，我是张三</h3>
+							<p class="card-text text-muted">
+								我热爱编程，正在学习 Bootstrap 5。我喜欢构建简洁、美观的网页界面。
+								<br>坐标：中国 · 北京
+							</p>
+
+							<hr class="my-4">
+
+							<!-- 技能标签 -->
+							<div class="mb-4">
+								<span class="badge bg-secondary fs-6 me-1">HTML5</span>
+								<span class="badge bg-secondary fs-6 me-1">CSS3</span>
+								<span class="badge bg-info fs-6 me-1">Bootstrap 5</span>
+								<span class="badge bg-success fs-6">JavaScript</span>
+							</div>
+
+							<!-- 社交按钮 -->
+							<div class="d-grid gap-2 d-md-block">
+								<a href="#" class="btn btn-outline-primary">
+									<i class="bi bi-github"></i> GitHub
+								</a>
+								<a href="#" class="btn btn-primary">
+									联系我
+								</a>
+							</div>
+						</div>
+
+						<!-- 底部 -->
+						<div class="card-footer bg-transparent text-center text-muted py-3">
+							<small>© 2024 张三。保留所有权利。</small>
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</div>
+
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+	</body>
+</html>
